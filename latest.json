@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "versionName": "0.3.0",
+  "versionCode": 3,
+  "packageId": "ar.digitalarcade.controller",
+  "minSdk": 26,
+  "sha256": "c7d9bf6abd5faadc5b27d17b5b79c6d1c3dbd93130d9e37d245492115515b3c7",
+  "signerSha256": "c6afe7a01ebdf5db5b92af0e6aff63a108291c074cfc9e82307e556528d00a6f",
+  "bytes": 1710834,
+  "apkUrl": "https://github.com/ArvoSalmi/digital-arcade-apk/releases/download/v0.3.0/Digital-Arcade-Mando-0.3.0-debug.apk",
+  "releaseUrl": "https://github.com/ArvoSalmi/digital-arcade-apk/releases/tag/v0.3.0"
+}
